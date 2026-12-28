@@ -2,8 +2,6 @@
 
 **`Desenvolvedor FullStack`**
 
-Tenho 18 anos e sou natural de Minas Gerais. Concluí o ensino médio, é estou fazendo faculdade Atualmente de Engenharia de Software, Eu gosto muito de Tecnologia e compartilho meu conhecimento 
-
 
 ### 🤖 Linguagens e Tecnologias
 
